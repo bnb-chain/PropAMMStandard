@@ -32,8 +32,8 @@ contract SignedSeqDecoderTest is Test {
     address otherOut = makeAddr("BTCB");
     address anyRelayer = makeAddr("anyRelayer");
 
-    uint256 makerKey = 0xA11CE;
-    uint256 otherKey = 0xB0B;
+    uint256 makerKey = uint256(uint40(bytes5("alice")));
+    uint256 otherKey = uint256(uint24(bytes3("bob")));
     address makerSigner;
 
     uint256 lane1;
